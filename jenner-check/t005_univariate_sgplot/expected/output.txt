@@ -1,0 +1,542 @@
+                                                   The Jenner System             05:57 Thursday, December 10, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  sbp
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               132.711111    Sum Observations         11944
+                            Std Deviation      16.4496128    Variance            270.589763
+                            Skewness           1.19638682    Kurtosis            3.31830952
+                            Uncorrected SS        1609184    Corrected SS        24082.4889
+                            Coeff Variation    12.3950532    Std Error Mean      1.73394144
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     132.7111     Std Deviation           16.44961
+                                 Median   130.0000     Variance               270.58976
+                                 Mode     118.0000     Range                  103.00000
+                                                       Interquartile Range     21.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  76.53725    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max         206
+                                                99%              206
+                                                95%              160
+                                                90%              152
+                                                75% Q3           142
+                                                50% Median       130
+                                                25% Q1           121
+                                                10%              114
+                                                5%               112
+                                                1%               103
+                                                0% Min           103
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              103        59       160         1
+                                              106        21       162        47
+                                              108        80       168        79
+                                              110        38       170         4
+                                              112        68       206        11
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  tobacco
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               3.82044444    Sum Observations        343.84
+                            Std Deviation      4.22611089    Variance            17.8600133
+                            Skewness           1.14696114    Kurtosis             0.7686785
+                            Uncorrected SS      2903.1628    Corrected SS        1589.54118
+                            Coeff Variation    110.618305    Std Error Mean       0.4454712
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     3.820444     Std Deviation            4.22611
+                                 Median   2.560000     Variance                17.86001
+                                 Mode     0.000000     Range                   18.20000
+                                                       Interquartile Range      5.91000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.576187    Pr > |t|    <.0001
+                                    Sign           M        36    Pr >= |M|   <.0001
+                                    Signed Rank    S      1314    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       18.20
+                                                99%            18.20
+                                                95%            12.20
+                                                90%            10.30
+                                                75% Q3          6.00
+                                                50% Median      2.56
+                                                25% Q1          0.09
+                                                10%             0.00
+                                                5%              0.00
+                                                1%              0.00
+                                                0% Min          0.00
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        88      12.2        84
+                                                0        85      13.6         5
+                                                0        77      14.0        20
+                                                0        76      14.1        12
+                                                0        71      18.2        25
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  ldl
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               4.79911111    Sum Observations        431.92
+                            Std Deviation      2.36480878    Variance            5.59232055
+                            Skewness           1.41874314    Kurtosis            4.03214509
+                            Uncorrected SS      2570.5486    Corrected SS        497.716529
+                            Coeff Variation    49.2759747    Std Error Mean      0.24927273
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     4.799111     Std Deviation            2.36481
+                                 Median   4.440000     Variance                 5.59232
+                                 Mode     1.820000     Range                   14.26000
+                                                       Interquartile Range      2.85000
+
+     Note: The mode displayed is the smallest of 7 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  19.25245    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       15.33
+                                                99%            15.33
+                                                95%             8.55
+                                                90%             7.39
+                                                75% Q3          6.09
+                                                50% Median      4.44
+                                                25% Q1          3.24
+                                                10%             1.91
+                                                5%              1.82
+                                                1%              1.07
+                                                0% Min          1.07
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             1.07        43      8.55        47
+                                             1.55        54      9.12        53
+                                             1.74        21      9.65        27
+                                             1.80        61     12.42        26
+                                             1.82        65     15.33        17
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  adiposity
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               24.9298889    Sum Observations       2243.69
+                            Std Deviation      7.78804219    Variance            60.6536011
+                            Skewness           -0.2660535    Kurtosis            -0.7540434
+                            Uncorrected SS     61333.1129    Corrected SS         5398.1705
+                            Coeff Variation     31.239779    Std Error Mean      0.82093173
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     24.92989     Std Deviation            7.78804
+                                 Median   25.66000     Variance                60.65360
+                                 Mode     24.65000     Range                   32.75000
+                                                       Interquartile Range     12.01000
+
+     Note: The mode displayed is the smallest of 4 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   30.3678    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      42.490
+                                                99%           42.490
+                                                95%           35.960
+                                                90%           34.045
+                                                75% Q3        30.960
+                                                50% Median    25.660
+                                                25% Q1        18.950
+                                                10%           13.095
+                                                5%            10.450
+                                                1%             9.740
+                                                0% Min         9.740
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             9.74        45     35.96        20
+                                            10.05        13     36.21         6
+                                            10.29        68     36.55        83
+                                            10.38        72     38.03         4
+                                            10.45        65     42.49        82
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  typea
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               55.4333333    Sum Observations          4989
+                            Std Deviation      8.86357272    Variance            78.5629213
+                            Skewness           -0.1334381    Kurtosis            0.52425675
+                            Uncorrected SS         283549    Corrected SS            6992.1
+                            Coeff Variation     15.989608    Std Error Mean       0.9343026
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     55.43333     Std Deviation            8.86357
+                                 Median   55.50000     Variance                78.56292
+                                 Mode     49.00000     Range                   48.00000
+                                                       Interquartile Range     12.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 7.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  59.33124    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        78.0
+                                                99%             78.0
+                                                95%             70.0
+                                                90%             66.5
+                                                75% Q3          61.0
+                                                50% Median      55.5
+                                                25% Q1          49.0
+                                                10%             45.5
+                                                5%              41.0
+                                                1%              30.0
+                                                0% Min          30.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               30        42        70        39
+                                               34        90        72        11
+                                               35        16        74        21
+                                               39        68        75        40
+                                               41        88        78        18
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  obesity
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               26.0774444    Sum Observations       2346.97
+                            Std Deviation       4.7869576    Variance            22.9149631
+                            Skewness           1.66572972    Kurtosis            5.66390366
+                            Uncorrected SS     63242.4115    Corrected SS        2039.43171
+                            Coeff Variation    18.3566975    Std Error Mean      0.50458964
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     26.07744     Std Deviation            4.78696
+                                 Median   25.74000     Variance                22.91496
+                                 Mode     24.86000     Range                   28.83000
+                                                       Interquartile Range      5.70000
+
+     Note: The mode displayed is the smallest of 4 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   51.6805    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       46.58
+                                                99%            46.58
+                                                95%            31.99
+                                                90%            30.39
+                                                75% Q3         28.64
+                                                50% Median     25.74
+                                                25% Q1         22.94
+                                                10%            20.94
+                                                5%             19.49
+                                                1%             17.75
+                                                0% Min         17.75
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                            17.75        74     31.99         4
+                                            17.81        72     32.73        18
+                                            19.15        71     38.80        27
+                                            19.37        87     45.72        82
+                                            19.49        36     46.58        45
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  alcohol
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               15.0853333    Sum Observations       1357.68
+                            Std Deviation      21.8894557    Variance            479.148272
+                            Skewness           2.00550611    Kurtosis            3.99984867
+                            Uncorrected SS     63125.2516    Corrected SS        42644.1962
+                            Coeff Variation    145.104223    Std Error Mean      2.30735123
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     15.08533     Std Deviation           21.88946
+                                 Median    4.64500     Variance               479.14827
+                                 Mode      0.00000     Range                  100.32000
+                                                       Interquartile Range     22.94000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  6.537944    Pr > |t|    <.0001
+                                    Sign           M      33.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      1139    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     100.320
+                                                99%          100.320
+                                                95%           61.710
+                                                90%           51.135
+                                                75% Q3        22.940
+                                                50% Median     4.645
+                                                25% Q1         0.000
+                                                10%            0.000
+                                                5%             0.000
+                                                1%             0.000
+                                                0% Min         0.000
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        90     61.71        66
+                                                0        89     66.65        54
+                                                0        87     72.00        80
+                                                0        85     97.20         1
+                                                0        81    100.32        56
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean               42.3777778    Sum Observations          3814
+                            Std Deviation      13.6139203    Variance            185.338826
+                            Skewness           -0.5049489    Kurtosis            -0.7324248
+                            Uncorrected SS         178124    Corrected SS        16495.1556
+                            Coeff Variation    32.1251397    Std Error Mean       1.4350332
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     42.37778     Std Deviation           13.61392
+                                 Median   45.00000     Variance               185.33883
+                                 Mode     53.00000     Range                   48.00000
+                                                       Interquartile Range     21.00000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 5.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  29.53087    Pr > |t|    <.0001
+                                    Sign           M        45    Pr >= |M|   <.0001
+                                    Signed Rank    S    2047.5    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max          63
+                                                99%               63
+                                                95%               61
+                                                90%               58
+                                                75% Q3            53
+                                                50% Median        45
+                                                25% Q1            32
+                                                10%               19
+                                                5%                17
+                                                1%                15
+                                                0% Min            15
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               15        71        61        28
+                                               15        43        61        60
+                                               15        14        62        19
+                                               16        49        63         2
+                                               17        85        63        30
+
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  chd
+
+                                                        Moments
+
+                            N                          90    Sum Weights                 90
+                            Mean                      0.4    Sum Observations            36
+                            Std Deviation       0.4926425    Variance            0.24269663
+                            Skewness           0.41520059    Kurtosis            -1.8696665
+                            Uncorrected SS             36    Corrected SS              21.6
+                            Coeff Variation    123.160624    Std Error Mean      0.05192908
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     0.400000     Std Deviation            0.49264
+                                 Median   0.000000     Variance                 0.24270
+                                 Mode     0.000000     Range                    1.00000
+                                                       Interquartile Range      1.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.702813    Pr > |t|    <.0001
+                                    Sign           M        18    Pr >= |M|   <.0001
+                                    Signed Rank    S       333    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max           1
+                                                99%                1
+                                                95%                1
+                                                90%                1
+                                                75% Q3             1
+                                                50% Median         0
+                                                25% Q1             0
+                                                10%                0
+                                                5%                 0
+                                                1%                 0
+                                                0% Min             0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                0        90         1        81
+                                                0        89         1        82
+                                                0        88         1        83
+                                                0        86         1        84
+                                                0        85         1        87
+

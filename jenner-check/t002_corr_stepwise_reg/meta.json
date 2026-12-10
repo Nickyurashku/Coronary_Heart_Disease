@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_corr_stepwise_reg",
+  "source_file": "proj_code_1.sas",
+  "source_blob_sha": "e5482a7600078cf107c5545e02472f4ee2910a85",
+  "source_commit": "de45ce09d52c7952c035b0a880e46b243246dadc",
+  "notes": "PROC CORR and stepwise PROC REG with VIF; same inline 90-row sample (chd/chd1)"
+}
