@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-10T05:57:55.051810Z",
+  "_captured_run_id": "r_e3f3ef315b904269bdcec649d26895a1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CHD1 has 90 observations and 10 variables.",
+    "NOTE: The data set WORK.CHD has 90 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

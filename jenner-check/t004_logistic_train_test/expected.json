@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-10T05:57:55.036136Z",
+  "_captured_run_id": "r_ac7ca283df6f4eda9865d2d6b4480a4b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CHD1 has 90 observations and 10 variables.",
+    "NOTE: The data set WORK.CHD has 90 observations and 10 variables.",
+    "NOTE: There were 90 observations read from the data set WORK.ALL.",
+    "NOTE: The data set WORK.TEST has 27 observations and 11 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

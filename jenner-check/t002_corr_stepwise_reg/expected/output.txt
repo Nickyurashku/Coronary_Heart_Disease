@@ -1,0 +1,149 @@
+                                                   The Jenner System             05:57 Thursday, December 10, 2026     1
+
+                                                   The CORR Procedure
+
+              9  Variables:  sbp      tobacco  ldl      adiposity typea    obesity  alcohol  age      chd
+
+
+                                                   Simple Statistics
+
+                    Variable          N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                    sbp              90   132.71111    16.44961       11944   103.00000   206.00000
+                    tobacco          90     3.82044     4.22611   343.84000     0.00000    18.20000
+                    ldl              90     4.79911     2.36481   431.92000     1.07000    15.33000
+                    adiposity        90    24.92989     7.78804        2244     9.74000    42.49000
+                    typea            90    55.43333     8.86357        4989    30.00000    78.00000
+                    obesity          90    26.07744     4.78696        2347    17.75000    46.58000
+                    alcohol          90    15.08533    21.88946        1358     0.00000   100.32000
+                    age              90    42.37778    13.61392        3814    15.00000    63.00000
+                    chd              90     0.40000     0.49264    36.00000     0.00000     1.00000
+
+
+                                       Pearson Correlation Coefficients, N = 90
+                                              Prob > |r| under H0: Rho=0
+
+                          sbp       tobacco           ldl     adiposity         typea       obesity       alcohol
+
+      sbp             1.00000       0.25714       0.15165       0.39948       0.20724       0.08072       0.30858
+                                     0.0144        0.1536        <.0001        0.0500        0.4495        0.0031
+
+      tobacco         0.25714       1.00000       0.18826       0.30927       0.24755       0.13546       0.27154
+                       0.0144                      0.0756        0.0030        0.0187        0.2030        0.0096
+
+      ldl             0.15165       0.18826       1.00000       0.45085       0.08826       0.28136       0.01621
+                       0.1536        0.0756                      <.0001        0.4081        0.0072        0.8795
+
+      adiposity       0.39948       0.30927       0.45085       1.00000      -0.01605       0.58954       0.07456
+                       <.0001        0.0030        <.0001                      0.8807        <.0001        0.4849
+
+      typea           0.20724       0.24755       0.08826      -0.01605       1.00000      -0.05991       0.00207
+                       0.0500        0.0187        0.4081        0.8807                      0.5748        0.9846
+
+      obesity         0.08072       0.13546       0.28136       0.58954      -0.05991       1.00000      -0.07207
+                       0.4495        0.2030        0.0072        <.0001        0.5748                      0.4997
+
+      alcohol         0.30858       0.27154       0.01621       0.07456       0.00207      -0.07207       1.00000
+                       0.0031        0.0096        0.8795        0.4849        0.9846        0.4997
+
+      age             0.49570       0.43694       0.38930       0.68934       0.14631       0.29038       0.15270
+                       <.0001        <.0001        0.0001        <.0001        0.1688        0.0055        0.1508
+
+      chd             0.29033       0.35583       0.24991       0.29292       0.32525       0.06223       0.07372
+                       0.0055        0.0006        0.0175        0.0051        0.0018        0.5601        0.4899
+
+
+                                                             age           chd
+
+                                         sbp             0.49570       0.29033
+                                                          <.0001        0.0055
+
+                                         tobacco         0.43694       0.35583
+                                                          <.0001        0.0006
+
+                                         ldl             0.38930       0.24991
+                                                          0.0001        0.0175
+
+                                         adiposity       0.68934       0.29292
+                                                          <.0001        0.0051
+
+                                         typea           0.14631       0.32525
+                                                          0.1688        0.0018
+
+                                         obesity         0.29038       0.06223
+                                                          0.0055        0.5601
+
+                                         alcohol         0.15270       0.07372
+                                                          0.1508        0.4899
+
+                                         age             1.00000       0.40274
+                                                                        <.0001
+
+                                         chd             0.40274       1.00000
+                                                          <.0001
+
+                                                   The Jenner System             05:57 Thursday, December 10, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: chd                                                 
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                               Stepwise Selection: Step 1
+                               Variable age Entered: R-Square = 0.1622 and C(p) = 7.7814
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   3.50358   3.50358     17.04    <.0001
+                           Error                  88  18.09642   0.20564                    
+                           Corrected Total        89  21.60000                              
+
+           Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F  Variance Inflation
+           ---------  ------------------  --------------  ----------  --------  --------  ------------------
+           Intercept            -0.21761         0.15708     0.39468      1.92    0.1694                   0
+           age                   0.01457         0.00353     3.50358     17.04    <.0001             1.00000
+
+                                            Bounds on condition number: 1, 1
+
+
+                                               Stepwise Selection: Step 2
+                              Variable typea Entered: R-Square = 0.2347 and C(p) = 1.6681
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   2   5.06916   2.53458     13.34    <.0001
+                           Error                  87  16.53084   0.19001                    
+                           Corrected Total        89  21.60000                              
+
+           Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F  Variance Inflation
+           ---------  ------------------  --------------  ----------  --------  --------  ------------------
+           Intercept            -0.99505         0.31009     1.95659     10.30    0.0019                   0
+           typea                 0.01513         0.00527     1.56557      8.24    0.0051             1.02187
+           age                   0.01313         0.00343     2.78416     14.65    0.0002             1.02187
+
+                                       Bounds on condition number: 1.0219, 4.0875
+
+
+                          All variables left in the model are significant at the 0.0500 level.
+
+
+                     No other variable met the 0.0500 significance level for entry into the model.
+
+
+                                               Summary of Stepwise Selection                                                
+
+    Step  Variable Entered  Variable Removed  Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+--------  ----------------  ----------------  --------------  ----------------  --------------  --------  --------  --------
+       1  age                                              1            0.1622          0.1622    7.7814     17.04    <.0001
+       2  typea                                            2            0.0725          0.2347    1.6681      8.24    0.0051
+
